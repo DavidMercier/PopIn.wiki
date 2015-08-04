@@ -34,6 +34,15 @@ Keywords
 -----------
 MATLAB ; Graphical User Interface (GUI) ; pop-in ; nanoindentation ; statistics ; Weibull ; cumulative distribution.
 
+Screenshot
+-------------
+
+.. figure:: https://github.com/DavidMercier/PopIn/blob/master/doc/_pictures/GUI_Main_Window_overview.png
+   :scale: 40 %
+   :align: center
+   
+   *Screenshot of the PopIn toolbox.*
+
 Links
 --------
 http://www.mathworks.fr/matlabcentral/fileexchange/45376--pop-in--analysis-from-indentation-tests
